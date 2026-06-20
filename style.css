@@ -1,0 +1,576 @@
+/* ===============================
+   GLOBAL STYLE
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+:root {
+    --black: #111111;
+    --dark-gray: #444444;
+    --gray: #777777;
+    --light-gray: #e5e5e5;
+    --white: #ffffff;
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+    background: var(--white);
+    color: var(--black);
+    line-height: 1.7;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* ===============================
+   SECTION GENERAL
+================================ */
+
+section {
+    padding: 120px 7%;
+}
+
+
+.section-number {
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--gray);
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+
+.section-title {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.15;
+    max-width: 800px;
+    margin-bottom: 50px;
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+    letter-spacing: -1px;
+}
+
+
+/* ===============================
+   FADE ANIMATION INITIAL
+================================ */
+
+.fade {
+    opacity: 0;
+    transform: translateY(45px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+/* ===============================
+   HERO SECTION
+================================ */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.hero h1 {
+    font-size: 80px;
+    line-height: .95;
+    font-weight: 800;
+}
+
+
+.hero-text {
+    font-size: 22px;
+    max-width: 850px;
+    color: var(--dark-gray);
+    margin-top: 25px;
+}
+
+
+/* ===============================
+   CURRENT FOCUS
+================================ */
+
+.focus-title {
+    margin-top: 55px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+.focus-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+
+.focus-card {
+    border: 1.5px solid var(--black);
+    border-radius: 18px;
+    padding: 20px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all .35s ease;
+    cursor: default;
+}
+
+
+.focus-card:hover {
+    background: var(--black);
+    color: var(--white);
+    transform: translateY(-6px);
+}
+
+
+
+/* ===============================
+   ABOUT SECTION
+================================ */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+
+.about h2 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 35px;
+}
+
+
+.about p {
+    font-size: 17px;
+    color: var(--dark-gray);
+    margin-bottom: 20px;
+}
+
+
+/* ===============================
+   TOP TALENT DNA
+================================ */
+
+.talent-box {
+    border: 1px solid var(--light-gray);
+    padding: 35px;
+    border-radius: 24px;
+    position: sticky;
+    top: 40px;
+}
+
+
+.talent-box h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+
+.tag {
+    display: inline-block;
+    border: 1px solid var(--black);
+    border-radius: 50px;
+    padding: 10px 18px;
+    margin: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all .3s ease;
+}
+
+
+.tag:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+
+
+/* ===============================
+   CORE STRENGTH
+================================ */
+
+
+.strength-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+
+.strength-card {
+    border: 1px solid var(--light-gray);
+    border-radius: 22px;
+    padding: 28px;
+    transition: .35s ease;
+}
+
+
+.strength-card:hover {
+    background: var(--black);
+    color: var(--white);
+    transform: translateY(-8px);
+}
+
+
+.strength-card h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+
+.strength-card p {
+    font-size: 15px;
+    color: var(--dark-gray);
+}
+
+
+.strength-card:hover p {
+    color: var(--white);
+}
+
+/* ===============================
+   TOOLS & SKILLS
+================================ */
+
+.tools-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+
+.tools-left h2 {
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--gray);
+    line-height: 1.3;
+}
+
+
+.tools-right h2 {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.tool-card {
+    border: 1.5px solid var(--black);
+    border-radius: 24px;
+    padding: 35px;
+    transition: all .35s ease;
+}
+
+
+.tool-card:hover {
+    background: var(--black);
+    color: var(--white);
+    transform: translateY(-8px);
+}
+
+
+.tool-card h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+
+.tool-card ul {
+    list-style: none;
+}
+
+
+.tool-card li {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+
+.tool-card:hover li {
+    color: var(--white);
+}
+
+
+
+/* ===============================
+   EXPERIENCE TIMELINE
+================================ */
+
+.timeline {
+    margin-top: 60px;
+}
+
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 45px;
+    margin-bottom: 50px;
+}
+
+
+.timeline-date {
+    color: var(--gray);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+
+.timeline-content {
+    border-left: 2px solid var(--black);
+    padding-left: 35px;
+    transition: all .35s ease;
+}
+
+
+.timeline-content:hover {
+    transform: translateX(12px);
+}
+
+
+.timeline-content h3 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+
+.timeline-content h4 {
+    font-size: 18px;
+    color: var(--dark-gray);
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+
+.timeline-content ul {
+    padding-left: 20px;
+}
+
+
+.timeline-content li {
+    margin-bottom: 14px;
+    color: var(--dark-gray);
+}
+
+
+
+/* ===============================
+   CONTACT SECTION
+================================ */
+
+.contact {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.contact-title {
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 900px;
+}
+
+
+.contact-text {
+    margin-top: 30px;
+    max-width: 700px;
+    font-size: 21px;
+    color: var(--dark-gray);
+}
+
+
+.contact-buttons {
+    margin-top: 50px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.button {
+    text-decoration: none;
+    color: var(--black);
+    border: 1.5px solid var(--black);
+    border-radius: 40px;
+    padding: 16px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all .35s ease;
+}
+
+
+.button:hover {
+    background: var(--black);
+    color: var(--white);
+    transform: translateY(-6px);
+}
+
+
+
+/* ===============================
+   FOOTER
+================================ */
+
+footer {
+    padding: 35px 7%;
+    border-top: 1px solid var(--light-gray);
+}
+
+
+footer p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media(max-width: 992px) {
+
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+
+    .focus-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .talent-box {
+        position: static;
+    }
+
+
+    .strength-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .tools-header {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+
+}
+
+
+@media(max-width: 768px) {
+
+
+    section {
+        padding: 90px 8%;
+    }
+
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+
+    .about h2,
+    .section-title,
+    .contact-title {
+        font-size: 34px;
+    }
+
+
+    .focus-grid,
+    .strength-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .contact-text {
+        font-size: 17px;
+    }
+
+
+    .button {
+        width: 100%;
+        text-align: center;
+    }
+
+
+    .timeline-content h3 {
+        font-size: 24px;
+    }
+
+
+    .timeline-content h4 {
+        font-size: 16px;
+    }
+
+
+}
